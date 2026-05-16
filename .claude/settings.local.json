@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la ~/.agent/skills/ 2>&1 | head -50)",
+      "Read(//Users/shmulikhazan/.agent/skills/**)",
+      "Bash(mkdir -p \"/Users/shmulikhazan/Downloads/dental landing page/.agent/skills\")",
+      "Bash(cp -r ~/.agent/skills/ui-ux-pro-max \"/Users/shmulikhazan/Downloads/dental landing page/.agent/skills/ui-ux-pro-max\")",
+      "Bash(mkdir -p ~/.claude/skills/ui-ux-pro-max)",
+      "Bash(cp -r ~/.agent/skills/ui-ux-pro-max/ ~/.claude/skills/ui-ux-pro-max/)",
+      "Bash(ls -la ~/.claude/skills/ui-ux-pro-max/)",
+      "Read(//Users/shmulikhazan/.claude/skills/ui-ux-pro-max/**)",
+      "Skill(ui-ux-pro-max)",
+      "Skill(ui-ux-pro-max:*)",
+      "Bash(python3 /Users/shmulikhazan/.claude/skills/ui-ux-pro-max/scripts/search.py \"dental clinic medical healthcare professional\" --design-system -p \"Dr Milad Dental\")",
+      "Bash(python3)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
